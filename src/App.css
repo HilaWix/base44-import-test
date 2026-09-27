@@ -1,0 +1,31 @@
+.lab {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.lab h1 {
+  margin: 0 0 16px;
+  font-size: 2.25rem;
+}
+
+.lab p {
+  margin: 0 0 24px;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.lab button {
+  padding: 10px 20px;
+  font: inherit;
+  color: #ffffff;
+  background: #111827;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lab button:hover {
+  background: #374151;
+}
