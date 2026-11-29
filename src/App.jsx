@@ -12,8 +12,11 @@ function App() {
         connect, change, preview, and pull request flow.
       </p>
       <button type="button" onClick={() => setClicks((count) => count + 1)}>
-        Clicked {clicks} {clicks === 1 ? 'time' : 'times'}
+        Click me
       </button>
+      <p>
+        Clicked {clicks} {clicks === 1 ? 'time' : 'times'}
+      </p>
     </main>
   )
 }
