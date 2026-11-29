@@ -6,7 +6,7 @@ function App() {
 
   return (
     <main className="lab">
-      <h1>Base Code Test Lab</h1>
+      <h1>Welcome back</h1>
       <p>
         This is a disposable docs test fixture for verifying the Base Code
         connect, change, preview, and pull request flow.
